@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "displayName": "Hyper Unity Commons",
   "description": "A collection of utility scripts for Unity",
-  "unity": "2021.2",
-  "unityRelease": "12f1",
+  "unity": "6000.7",
+  "unityRelease": "1f1",
   "dependencies": {
-    "com.unity.inputsystem": "1.19"
+    "com.unity.inputsystem": "1.19.0"
   },
   "resolutionStrategy": "highestMinor",
   "keywords": [
@@ -14,8 +14,8 @@
   ],
   "author": {
     "name": "Long Nguyen Huu",
-    "email": "contact@longnguyenhuu.com",
-    "url": "http://longnguyenhuu.com"
+    "url": "http://longnguyenhuu.com",
+    "email": "contact@longnguyenhuu.com"
   },
   "documentationUrl": "https://bitbucket.org/hsandt/hyper-unity-commons",
   "licensesUrl": "https://bitbucket.org/hsandt/hyper-unity-commons/blob/master/LICENSE"
