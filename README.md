@@ -30,7 +30,7 @@ In most cases, the Define Constraints are defined automatically using Version De
 The following free 3rd party packages are optional:
 
 - [nl.jeffreylanters.tweens](https://github.com/jeffreylanters/unity-tweens) ^3.4 (available on [openupm](https://openupm.com/packages/nl.jeffreylanters.tweens/); if present, NL_JEFFREYLANTERS_TWEENS is defined)
-- [com.eflatun.scenereference](https://github.com/starikcetin/Eflatun.SceneReference) ^4.1 (available on [openupm](https://openupm.com/packages/com.eflatun.scenereference/); if present, COM_EFLATUN_SCENEREFERENCE is defined)
+- [com.eflatun.scenereference](https://github.com/starikcetin/Eflatun.SceneReference) ^5.0 (available on [openupm](https://openupm.com/packages/com.eflatun.scenereference/); if present, COM_EFLATUN_SCENEREFERENCE is defined)
 
 Quick command-line to install all free 3rd party packages (requires `openupm`):
 

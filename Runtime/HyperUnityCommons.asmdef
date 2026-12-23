@@ -24,7 +24,7 @@
         },
         {
             "name": "com.eflatun.scenereference",
-            "expression": "[4.1,5.0)",
+            "expression": "[5.0,6.0)",
             "define": "COM_EFLATUN_SCENEREFERENCE"
         },
         {
