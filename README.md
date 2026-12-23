@@ -15,7 +15,7 @@ Improvement suggestions are welcome. I don't take pull requests at the moment, b
 
 ## Supported Unity versions
 
-- Unity 6000.4
+- Unity 6000.7
 
 ## Dependencies
 
